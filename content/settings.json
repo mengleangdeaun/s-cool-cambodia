@@ -1,0 +1,36 @@
+{
+  "companyName": "S-COOL Cambodia",
+  "tagline": "Heat-rejecting window film for cars and buildings, made for Cambodia's climate.",
+  "description": "Ceramic window film, paint protection film and safety film for cars, homes and buildings in Cambodia.",
+  "phones": [
+    "012 836 896",
+    "016 836 896"
+  ],
+  "email": "cambodia@scoolfilm.com",
+  "locations": [
+    {
+      "name": "S-COOL Tep Phon",
+      "address": "#281AB, Street 182 (Tep Phon), Phnom Penh, Cambodia",
+      "hours": "8:00 AM - 5:00 PM",
+      "mapUrl": "https://maps.app.goo.gl/bhq9hYLDdKYJgM1V6",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1691.6326194120834!2d104.89432712934857!3d11.561548097368998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310951a03b1e97a7%3A0x42d76f091cfac7c6!2sS-COOL%20Cambodia!5e0!3m2!1sen!2skh!4v1797846351676!5m2!1sen!2skh"
+    },
+    {
+      "name": "S-COOL Hanoi",
+      "address": "#9, Street 1019 (Hanoi), Phnom Penh, Cambodia",
+      "hours": "8:00 AM - 5:00 PM",
+      "mapUrl": "https://maps.app.goo.gl/7nVn6MBqb5bDj1ZH8",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.7567867783278!2d104.86800117570934!3d11.56928534406772!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310951000a11d941%3A0x4953fd66ee2d459e!2sS-COOL%20Hanoi%201019!5e0!3m2!1sen!2skh!4v1797846569063!5m2!1sen!2skh"
+    }
+  ],
+  "social": [
+    {
+      "network": "facebook",
+      "url": "https://www.facebook.com/scoolfilmcambodia"
+    },
+    {
+      "network": "tiktok",
+      "url": "https://www.tiktok.com/@scoolcambodia"
+    }
+  ]
+}

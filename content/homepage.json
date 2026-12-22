@@ -1,0 +1,50 @@
+{
+  "heroTitle": "Stay cool. Stay safe.",
+  "heroText": "Ceramic window film that blocks heat, glare and harmful UV rays, for your car, your home and your building. Trusted across the region since 2007.",
+  "heroImage": "/images/home/heroImage.avif",
+  "stats": [
+    {
+      "value": "99%",
+      "label": "of infrared heat rejected by Super Xtreme 55 film"
+    },
+    {
+      "value": "99%",
+      "label": "of UV rays blocked: UVA, UVB and UVC"
+    },
+    {
+      "value": "60%",
+      "label": "of visible light let through at most, so the view stays clear"
+    },
+    {
+      "value": "2007",
+      "label": "making window film, with R&D in Singapore"
+    }
+  ],
+  "pillarsTitle": "Comfort, protection, safety and happiness",
+  "pillars": [
+    {
+      "title": "Comfort",
+      "text": "Stay cooler on every journey and in every space."
+    },
+    {
+      "title": "Protection",
+      "text": "Shield against heat, harmful UV rays and glare."
+    },
+    {
+      "title": "Safety",
+      "text": "Advanced safety and security films that hold glass together."
+    },
+    {
+      "title": "Happiness",
+      "text": "More enjoyable time wherever people travel and live."
+    }
+  ],
+  "featuredProducts": [
+    "automotive-heat-protection-film",
+    "paint-protection-film",
+    "architectural-sun-control-film"
+  ],
+  "ctaTitle": "Not sure which film is right for you?",
+  "ctaText": "Tell us about your car or building. We'll recommend the right film and give you a clear quote.",
+  "seo": {}
+}
