@@ -29,7 +29,7 @@ export default async function ProjectsPage() {
           ) : (
             <EmptyState>
               Project stories are coming soon. Until then,{" "}
-              <Link href={`/contact?subject=${encodeURIComponent("References for a similar project")}`} className="font-medium text-ink underline decoration-brand decoration-2 underline-offset-4">
+              <Link href="/contact" className="font-medium text-ink underline decoration-brand decoration-2 underline-offset-4">
                 ask us for references
               </Link>{" "}
               from installations like yours.

@@ -16,7 +16,3 @@ export const companyNav = [
   { label: "Careers", href: "/careers" },
   { label: "Contact", href: "/contact" },
 ] as const;
-
-export function quoteHref(productSlug?: string) {
-  return productSlug ? `/contact?product=${encodeURIComponent(productSlug)}` : "/contact";
-}

@@ -31,6 +31,6 @@ export default defineConfig({
         url: baseURL,
         timeout: 240_000,
         reuseExistingServer: !process.env.CI,
-        env: { CONTACT_DRY_RUN: "1", NEXT_TELEMETRY_DISABLED: "1" },
+        env: { NEXT_TELEMETRY_DISABLED: "1" },
       },
 });

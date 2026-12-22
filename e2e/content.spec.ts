@@ -16,7 +16,7 @@ test.describe("products from Keystatic", () => {
       expect(res?.status()).toBe(200);
       await expect(page.getByRole("heading", { level: 1 })).toHaveText(productTitle(slug));
       const quote = page.getByRole("link", { name: "Get a quote for this film" });
-      await expect(quote).toHaveAttribute("href", `/contact?product=${slug}`);
+      await expect(quote).toHaveAttribute("href", "/contact");
     });
   }
 });

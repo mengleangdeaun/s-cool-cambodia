@@ -74,6 +74,6 @@ docker build \
 docker run -p 3000:3000 --env-file .env.production scool-web
 ```
 
-Runtime environment variables are listed in `.env.example`: the Keystatic GitHub App secrets and SMTP settings for the quote form.
+Runtime environment variables are listed in `.env.example`: the Keystatic GitHub App secrets.
 
 To publish content edits automatically, have your pipeline rebuild and redeploy on every push to `main`. The commented `deploy` job in `.github/workflows/ci.yml` is where that goes.

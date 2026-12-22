@@ -11,7 +11,7 @@ import { ProductGrid } from "@/components/product-card";
 import { CtaBand } from "@/components/sections";
 import { JsonLd } from "@/components/json-ld";
 import { categories, getProduct, getProducts, staticParams } from "@/lib/content";
-import { quoteHref, siteUrl } from "@/lib/site";
+import { siteUrl } from "@/lib/site";
 
 export async function generateStaticParams() {
   return staticParams((await getProducts()).map((p) => p.slug));
@@ -88,7 +88,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
                 </ul>
               )}
               <div className="mt-10 flex flex-wrap gap-3">
-                <ButtonLink href={quoteHref(product.slug)}>Get a quote for this film</ButtonLink>
+                <ButtonLink href="/contact">Get a quote for this film</ButtonLink>
                 <ButtonLink href={cat.href} variant="secondary">
                   More {cat.title.toLowerCase()} films
                 </ButtonLink>

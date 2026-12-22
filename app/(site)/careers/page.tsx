@@ -4,7 +4,7 @@ import { Container, Section } from "@/components/ui/container";
 import { RichText } from "@/components/ui/rich-text";
 import { ButtonLink } from "@/components/ui/button";
 import { EmptyState, PageHeader } from "@/components/sections";
-import { getCareers } from "@/lib/content";
+import { getCareers, getSettings } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Careers",
@@ -13,7 +13,9 @@ export const metadata: Metadata = {
 };
 
 export default async function CareersPage() {
-  const jobs = await getCareers();
+  const [jobs, { email }] = await Promise.all([getCareers(), getSettings()]);
+  const apply = (title: string) =>
+    email ? `mailto:${email}?subject=${encodeURIComponent(`Job application: ${title}`)}` : "/contact";
   return (
     <>
       <PageHeader title="Work with us" intro="We're always looking for careful installers and friendly, knowledgeable sales people." />
@@ -34,7 +36,7 @@ export default async function CareersPage() {
                     <div className="mt-6">
                       {j.summary && <p className="mb-4 text-ink-2">{j.summary}</p>}
                       <RichText content={j.body} />
-                      <ButtonLink href={`/contact?subject=${encodeURIComponent(`Job application: ${j.title}`)}`} className="mt-6">
+                      <ButtonLink href={apply(j.title)} className="mt-6">
                         Apply
                       </ButtonLink>
                     </div>
@@ -43,7 +45,10 @@ export default async function CareersPage() {
               ))}
             </ul>
           ) : (
-            <EmptyState>There are no open positions right now. You&apos;re welcome to send us your CV through the contact page.</EmptyState>
+            <EmptyState>
+              There are no open positions right now. You&apos;re welcome to send us your CV
+              {email ? <> at <a href={`mailto:${email}`} className="font-medium text-ink underline decoration-brand decoration-2 underline-offset-4">{email}</a>.</> : " through the contact page."}
+            </EmptyState>
           )}
         </Container>
       </Section>
