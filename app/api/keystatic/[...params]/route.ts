@@ -1,4 +1,8 @@
 import { makeRouteHandler } from "@keystatic/next/route-handler";
-import config from "@/keystatic.config";
+import config, { editorEnabled } from "@/keystatic.config";
 
-export const { POST, GET } = makeRouteHandler({ config });
+const handler = makeRouteHandler({ config });
+const notFound = () => new Response("Not Found", { status: 404 });
+
+export const GET = editorEnabled ? handler.GET : notFound;
+export const POST = editorEnabled ? handler.POST : notFound;

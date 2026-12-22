@@ -31,6 +31,6 @@ export default defineConfig({
         url: baseURL,
         timeout: 240_000,
         reuseExistingServer: !process.env.CI,
-        env: { NEXT_TELEMETRY_DISABLED: "1" },
+        env: { KEYSTATIC_LOCAL_EDITOR: "1", NEXT_TELEMETRY_DISABLED: "1" },
       },
 });

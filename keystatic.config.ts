@@ -14,6 +14,13 @@ const storage = githubRepo
   ? ({ kind: "github", repo: githubRepo as `${string}/${string}` } as const)
   : ({ kind: "local" } as const);
 
+/**
+ * Local mode reads and writes the server's disk with no login, so a production build serves the
+ * editor only in GitHub mode. KEYSTATIC_LOCAL_EDITOR=1 opts back in (E2E tests only; never on a public host).
+ */
+export const editorEnabled =
+  storage.kind === "github" || process.env.NODE_ENV !== "production" || process.env.KEYSTATIC_LOCAL_EDITOR === "1";
+
 const seo = fields.object(
   {
     title: fields.text({
