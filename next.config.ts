@@ -20,6 +20,8 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   output: "standalone",
   poweredByHeader: false,
+  // Keystatic's GitHub mode redirects dev from localhost to 127.0.0.1 (its OAuth callback host).
+  allowedDevOrigins: ["127.0.0.1"],
   // Keystatic content is read from disk; make sure it ships with the standalone server.
   outputFileTracingIncludes: { "/**": ["./content/**/*"] },
   turbopack: {
