@@ -70,6 +70,7 @@ The app builds to a self-contained Node server (`output: "standalone"`).
 docker build \
   --build-arg NEXT_PUBLIC_SITE_URL=https://www.scool-cambodia.com \
   --build-arg NEXT_PUBLIC_KEYSTATIC_GITHUB_REPO=<owner>/<repo> \
+  --build-arg NEXT_PUBLIC_KEYSTATIC_GITHUB_APP_SLUG=<github-app-slug> \
   -t scool-web .
 docker run -p 3000:3000 --env-file .env.production scool-web
 ```
